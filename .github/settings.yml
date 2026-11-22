@@ -1,5 +1,14 @@
+# Repository configuration, managed by the Settings app
+# (https://github.com/repository-settings/app). The shared defaults come from
+# regulad/.github; this file sets only what is this repository's own.
+_extends: .github
+
 repository:
   name: MineTime
-  description: MineTime restricts Minecraft servers to a schedule; making them joinable only at certain times.
+  description: >-
+    MineTime restricts Minecraft servers to a schedule; making them joinable only at certain times.
   homepage: https://github.com/regulad/MineTime
+  private: false
+  # Topics: comma-and-space separated string, NOT a YAML list.
+  topics: ""
   default_branch: master
