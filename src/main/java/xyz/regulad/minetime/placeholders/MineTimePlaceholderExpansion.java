@@ -30,6 +30,6 @@ public class MineTimePlaceholderExpansion extends PlaceholderExpansion {
 
     @Override
     public @Nullable String onRequest(final @Nullable OfflinePlayer player, final @NotNull String identifier) {
-        return null; // TODO
+        return null; // TODO(#1)
     }
 }
